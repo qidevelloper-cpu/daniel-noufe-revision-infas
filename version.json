@@ -1,10 +1,22 @@
 {
- "v": "45d60515fc",
+ "v": "577dc85582",
  "date": "2026-12-23",
- "sig": "e1b525f456c1c9ab2a61f409709a6953b3688dbb",
+ "sig": "856464c8894620b3e984db48dc9d1c933053c9aa",
  "notes": [
   {
-   "t": "Nouvelle mise à jour"
+   "t": "Agrandis le texte avec A+ dans tes sujets"
+  },
+  {
+   "t": "🔄 Cours mis à jour : Chirurgie ",
+   "m": "chir"
+  },
+  {
+   "t": "🔄 Cours mis à jour : CORRECTION NATIONALE DES EXAMENS BLANCS IDE/SF MAE",
+   "m": "xmvkq4zed"
+  },
+  {
+   "t": "🔄 Cours mis à jour : Tous les sujets prépa D.E",
+   "m": "xprepade"
   }
  ],
  "mats": {
@@ -34,7 +46,7 @@
   },
   "chir": {
    "t": "Chirurgie ",
-   "h": "35cade549c5034ab5b782d93143d330c565a3b25"
+   "h": "6e52b98963afdd8a659f6c0ed15c64b759f7a3e3"
   },
   "endo": {
    "t": "Endocrinologie & Oncologie",
@@ -42,7 +54,7 @@
   },
   "xmvkq4zed": {
    "t": "CORRECTION NATIONALE DES EXAMENS BLANCS IDE/SF MAE",
-   "h": "295c511386ee1304d4d16ae1824534d32184e22f"
+   "h": "8ec6b4fe5ff57953c6c873b19a7a17aadf2b9efd"
   },
   "xmvkq53re": {
    "t": "Pharmacologie",
@@ -86,7 +98,7 @@
   },
   "xprepade": {
    "t": "Tous les sujets prépa D.E",
-   "h": "7aa18db5a990ab158ae950c413b1ac4edf6c3cf7"
+   "h": "7958f4f378df6ee8adb3a341dcde95d54478c5d1"
   },
   "xformules": {
    "t": "Réviser les formules",
@@ -114,6 +126,27 @@
   }
  },
  "hist": [
+  {
+   "v": "577dc85582",
+   "date": "2026-12-23",
+   "notes": [
+    {
+     "t": "Agrandis le texte avec A+ dans tes sujets"
+    },
+    {
+     "t": "🔄 Cours mis à jour : Chirurgie ",
+     "m": "chir"
+    },
+    {
+     "t": "🔄 Cours mis à jour : CORRECTION NATIONALE DES EXAMENS BLANCS IDE/SF MAE",
+     "m": "xmvkq4zed"
+    },
+    {
+     "t": "🔄 Cours mis à jour : Tous les sujets prépa D.E",
+     "m": "xprepade"
+    }
+   ]
+  },
   {
    "v": "45d60515fc",
    "date": "2026-12-23",
@@ -202,19 +235,10 @@
      "t": "Santé infantile (Prépa D.E) : réponses et explications ajoutées"
     }
    ]
-  },
-  {
-   "v": "420c4ef3c8",
-   "date": "2026-12-08",
-   "notes": [
-    {
-     "t": "Nouvelle mise à jour"
-    }
-   ]
   }
  ],
  "moteur": 2,
  "format": 2,
  "oblig": 1,
- "auto": 6
+ "auto": 5
 }
