@@ -1,10 +1,10 @@
 {
- "v": "ab3e8214d2",
- "date": "2026-12-24",
- "sig": "66ccb601d0d6a775c878cfb25c002cfece8c448e",
+ "v": "783eddf42e",
+ "date": "2026-12-30",
+ "sig": "6427fc5c166121c0d5c0a0cb666706744e65a2af",
  "notes": [
   {
-   "t": "Nouvelle mise à jour"
+   "t": "🫀 Nouveau : l'Atlas 3D du corps humain"
   }
  ],
  "mats": {
@@ -115,6 +115,15 @@
  },
  "hist": [
   {
+   "v": "783eddf42e",
+   "date": "2026-12-30",
+   "notes": [
+    {
+     "t": "🫀 Nouveau : l'Atlas 3D du corps humain"
+    }
+   ]
+  },
+  {
    "v": "ab3e8214d2",
    "date": "2026-12-24",
    "notes": [
@@ -206,18 +215,9 @@
      "t": "Nouveau look : accueil plus court, 17 couleurs au choix et messages de motivation"
     }
    ]
-  },
-  {
-   "v": "a41b7c9edd",
-   "date": "2026-12-22",
-   "notes": [
-    {
-     "t": "Mises à jour plus légères : moins de données utilisées"
-    }
-   ]
   }
  ],
  "moteur": 2,
  "format": 2,
- "auto": 4
+ "oblig": 1
 }
