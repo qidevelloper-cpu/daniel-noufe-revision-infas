@@ -1,10 +1,10 @@
 {
- "v": "e3a0064ec7",
+ "v": "28a24dac7f",
  "date": "2027-01-01",
- "sig": "8b3dfa3ce270f7454b4977c9ff210f0ad80b0225",
+ "sig": "935e6cb12dc8d585239529f1be632aad203c7614",
  "notes": [
   {
-   "t": "Nouvelle mise à jour"
+   "t": "🌊 Paie ton Pass avec Wave dans l'appli"
   }
  ],
  "mats": {
@@ -115,6 +115,15 @@
  },
  "hist": [
   {
+   "v": "28a24dac7f",
+   "date": "2027-01-01",
+   "notes": [
+    {
+     "t": "🌊 Paie ton Pass avec Wave dans l'appli"
+    }
+   ]
+  },
+  {
    "v": "e3a0064ec7",
    "date": "2027-01-01",
    "notes": [
@@ -194,30 +203,10 @@
      "t": "Joyeuses fêtes ! Nouveau décor et sujets rangés par licence"
     }
    ]
-  },
-  {
-   "v": "577dc85582",
-   "date": "2026-12-23",
-   "notes": [
-    {
-     "t": "Agrandis le texte avec A+ dans tes sujets"
-    },
-    {
-     "t": "🔄 Cours mis à jour : Chirurgie ",
-     "m": "chir"
-    },
-    {
-     "t": "🔄 Cours mis à jour : CORRECTION NATIONALE DES EXAMENS BLANCS IDE/SF MAE",
-     "m": "xmvkq4zed"
-    },
-    {
-     "t": "🔄 Cours mis à jour : Tous les sujets prépa D.E",
-     "m": "xprepade"
-    }
-   ]
   }
  ],
  "moteur": 2,
  "format": 2,
- "oblig": 1
+ "oblig": 1,
+ "auto": 2
 }
